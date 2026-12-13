@@ -24,46 +24,56 @@
 <div class="wrap narrow">
   <div class="legal-head">
     <h1>Privacy Policy</h1>
-    <div class="meta">Morpho: AI Fitness Coach &middot; Last updated: June 2026</div>
+    <div class="meta">Morpho &middot; Last updated December 13, 2026</div>
   </div>
 
   <div class="legal">
-    <p class="promise">Your data, your judgment. We encrypt your data in transit and at rest on our servers, and we never sell it; on-device data is protected by your phone's app sandbox. This policy explains what we collect, why, and the control you have.</p>
+    <p class="promise">We encrypt your data in transit and at rest on our servers. We never sell it. Your phone’s app sandbox protects data stored on your device. This policy explains what we collect, why and what you can control. Changes specific to version 1.3.3 apply once you update the app.</p>
 
     <h2>What we collect</h2>
     <ul>
-      <li><strong>Account:</strong> your email and (optional) name when you sign up.</li>
-      <li><strong>Body profile:</strong> goal, age, height, weight, training days, dietary preferences, equipment, and any injuries you choose to share.</li>
-      <li><strong>Activity:</strong> workouts you start or complete, meals you log or scan, weight and measurement entries, and your subscription state.</li>
-      <li><strong>Apple Health (iOS, optional):</strong> steps, active &amp; resting energy, heart rate, resting heart rate, heart-rate variability, VO₂ max, blood oxygen, respiratory rate, body &amp; wrist temperature, sleep, body weight, and — if you track them in an app that syncs to Health — menstrual cycle markers. Read only after you grant permission in the iOS prompt, and used to tune your daily targets, recovery insights, and AI coaching.</li>
-      <li><strong>Health Connect (Android, optional):</strong> steps, active &amp; total energy, heart rate, resting heart rate, heart-rate variability, VO₂ max, blood oxygen, respiratory rate, body temperature, sleep stages, and body weight. Read only after you grant permission in Health Connect, and used to tune your daily targets, recovery insights, and AI coaching. With your permission we also write your logged weight and completed workouts back to Health Connect so your other apps stay in sync. We never use Health Connect data for advertising and never share it with data brokers.</li>
-      <li><strong>Diagnostics:</strong> crash reports (via Sentry) and product-usage events (via PostHog), tied to your account so we can debug your issues. Both can be turned off any time in Settings.</li>
+      <li>We use your <strong>account ID, email and optional name</strong> to manage your account.</li>
+      <li>Your <strong>profile</strong> may include your goals, age, sex, height, weight, training days, dietary preferences, equipment and any injuries you choose to share.</li>
+      <li>Your <strong>activity and journal</strong> may include workouts, sets, meals you log or scan, measurements, progress photos, medication logs, cycle entries and saved lab results. We also use your subscription status to manage access.</li>
+      <li>With your permission, Morpho can read steps, active and resting energy, heart rate, resting heart rate, heart rate variability, VO₂ max, blood oxygen, blood glucose, respiratory rate, body and wrist temperature, sleep, weight and menstrual flow from <strong>Apple Health</strong> on iOS.</li>
+      <li>With your permission, Morpho can read steps, active and total energy, heart rate, resting heart rate, heart rate variability, VO₂ max, blood oxygen, respiratory rate, body temperature, sleep stages and weight from <strong>Health Connect</strong> on Android.</li>
+      <li>Optional <strong>diagnostics and analytics</strong> help us identify errors and understand how people use Morpho. The settings and providers are described below.</li>
     </ul>
 
-    <h2>What we don't collect</h2>
+    <h2>Health connections</h2>
+    <p>We use the health readings you allow to personalise your goals, recovery insights and coaching. You can separately allow Morpho to save your weight and completed workouts to Apple Health or Health Connect.</p>
+    <p>Starting with version 1.3.3, daily summary uploads from these health apps are off by default. To save summaries to your account on Supabase for trends, open <strong>Settings &rarr; Notifications &amp; privacy</strong> and turn on <strong>Sync Apple Health summaries</strong> or <strong>Sync Health Connect summaries</strong>. Turning this off stops future summary uploads from this device. Earlier uploads remain. Other wearable connections and AI requests work separately.</p>
+    <p>In version 1.3.3, new period start dates imported from Apple Health stay on your device, even after edits. Periods you log manually can sync with your account. Earlier versions may have saved imported dates and daily summaries to your account.</p>
+
+    <h2>How we limit data use</h2>
     <ul>
       <li>We don't sell your data to advertisers, ever.</li>
       <li>We don't track you across other apps or websites.</li>
       <li>We don't access your contacts, location, or microphone.</li>
-      <li>We never sell your Apple Health or Health Connect data or use it for advertising, and we never share it with data brokers. (One exception: recovery signals like sleep and heart-rate variability are sent to our AI provider to generate your coaching — see "AI processing" below.)</li>
+      <li>We never sell your health information, use it for advertising or share it with data brokers.</li>
     </ul>
 
     <h2>How we use what we collect</h2>
     <p>We use your profile and activity to generate your personalised training and nutrition plans, track your progress, and improve the app. Diagnostics help us find crashes and broken flows so we can fix them.</p>
 
     <h2>AI processing</h2>
-    <p>When you scan a meal, log food by text, run a body or form analysis, or chat with the AI coach, the relevant content — your meal/body photos, the text you enter, basic profile stats (age, sex, height, weight, goals), and recovery signals derived from Apple Health or Health Connect (such as sleep, heart-rate variability, resting heart rate, and training-readiness) — is sent to our AI provider (OpenAI) to generate your result or coaching reply. It is processed only to return your result, is not used to train their models, and is never used for advertising. We never send your name, your medication names, or your contact details.</p>
+    <p>When you use an AI feature, Morpho sends the information needed for your request to OpenAI through our servers. Depending on the feature, this can include meal or body photos, video frames for form analysis, text you enter, recent chat history, profile details and recovery signals such as sleep, heart rate variability and resting heart rate. AI features can use these signals even when daily summary uploads are off. Remove identifying details from images and text before sending.</p>
+    <p>For <strong>lab scans</strong>, OpenAI receives the entire selected report photo to read the printed values. Cover names, dates of birth, contact details, patient numbers, barcodes and other identifiers before sending. In version 1.3.3, Morpho asks permission before each attempt, including retries. Choose <strong>Cancel</strong> to keep the photo from being sent. You choose separately whether to save the extracted values to your account.</p>
 
     <h2>Who processes your data</h2>
     <ul>
       <li><strong>Supabase</strong> — your account and content (hosted Postgres), encrypted at rest and in transit.</li>
-      <li><strong>Sentry</strong> &amp; <strong>PostHog</strong> — diagnostics and usage analytics, under our organisation.</li>
+      <li><strong>Sentry</strong> receives error reports that may include your account ID. <strong>PostHog</strong> receives app usage events. You can turn off both in Settings.</li>
       <li><strong>RevenueCat</strong> and the <strong>Apple App Store</strong> — subscription state and billing.</li>
       <li><strong>OpenAI</strong> — AI analysis requests, as described above.</li>
     </ul>
 
+    <h2>Optional diagnostics and analytics</h2>
+    <p>In version 1.3.3, manage <strong>Share diagnostics and analytics</strong> in <strong>Settings &rarr; Notifications &amp; privacy</strong>. When enabled, PostHog receives app openings, onboarding steps, subscription offer views and checkout actions with a random visit ID. The ID changes when you restart the app, switch accounts or turn off analytics. These events exclude your account ID, Apple Health data, Watch readings, nutrition and workout records. Earlier versions may have linked usage events to your account.</p>
+    <p>If you enable this setting in the updated app, we may also count future subscription events reported by RevenueCat, including trials, payments, renewals, cancellations, refunds and expirations. For these counts, we check your account preference and record the day, plan, event type, amount and currency when available, plus a hashed event ID to avoid duplicates. These counts contain no account ID or receipt. Turning the setting off stops new counts once your preference syncs. Past counts cannot be looked up by account ID.</p>
+
     <h2>Data retention &amp; your rights</h2>
-    <p>You can export or delete your account at any time from Settings &rarr; Help &amp; legal &rarr; Delete account. Deletion removes all rows we hold for you immediately and is irreversible. We keep your data only as long as your account is active or as needed to provide the service and meet legal obligations.</p>
+    <p>We keep account records while your account is active or as needed to provide our services or meet legal obligations. In version 1.3.3, sign in and open <strong>My saved history &rarr; Export my data</strong> to download your saved account records. To permanently delete your account and linked records, open <strong>Settings &rarr; Help &amp; legal &rarr; Delete account</strong>. Cancel subscriptions separately in the App Store.</p>
 
     <h2>Your privacy rights</h2>
     <p>Depending on where you live (for example under the EU/UK GDPR or California's CCPA/CPRA), you may have the right to access, correct, export, restrict, or delete your personal data, to object to certain processing, and to withdraw consent. You can exercise these in-app (in Settings) or by emailing us, and we will respond within the time your law requires. We do not sell personal information, and we do not use it for cross-context behavioural advertising. Where we rely on a legal basis under the GDPR, it is your consent, performance of our contract with you, or our legitimate interest in running and improving the app.</p>
@@ -87,7 +97,7 @@
     <p>We may update this policy as the app evolves. Material changes are announced in-app, and the "last updated" date above will change.</p>
 
     <h2>Contact</h2>
-    <p>Questions or requests: <a href="mailto:brohvolodimir@gmail.com">brohvolodimir@gmail.com</a>.</p>
+    <p>For questions or requests, email <a href="mailto:brohvolodimir@gmail.com">brohvolodimir@gmail.com</a>.</p>
   </div>
 </div>
 
