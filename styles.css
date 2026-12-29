@@ -104,6 +104,7 @@ h2.sec{font-size:clamp(26px,4vw,36px);letter-spacing:-.8px;font-weight:820;line-
 .legal-head h1{font-size:34px;letter-spacing:-.8px;color:var(--ink)}
 .legal-head .meta{color:var(--muted);font-size:14px;margin-top:4px}
 .legal{background:var(--cream);border:1px solid var(--line);border-radius:var(--radius-lg);padding:30px 34px 38px;box-shadow:var(--shadow);margin-bottom:40px}
+.legal h2[id]{scroll-margin-top:96px}
 .legal h2{font-size:19px;margin-top:28px;color:var(--ink);border-top:1px solid var(--line);padding-top:22px}
 .legal h2:first-of-type{border-top:0;padding-top:0;margin-top:6px}
 .legal p,.legal li{color:var(--text-2);font-size:15px;margin-top:8px}
@@ -119,3 +120,18 @@ footer{background:linear-gradient(180deg,#1F5E3A,#0F2E1A);color:#CFE2C8;margin-t
 .foot-links a{color:#CFE2C8;font-size:14.5px;font-weight:600}
 .foot-links a:hover{color:#fff;opacity:1}
 .copy{margin-top:26px;color:rgba(207,226,200,.62);font-size:13px}
+
+.hero p.sub a{color:var(--gold-pale);text-decoration:underline;text-underline-offset:3px}
+.policy-links{display:flex;flex-wrap:wrap;gap:8px 24px;padding-top:12px}
+.policy-links a,.legal a,.note a,.band a{text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.policy-links a{font-size:15px;font-weight:650;color:var(--forest)}
+.legal ol{padding-left:22px}
+.legal,.legal-head,.foot-links,.copy{overflow-wrap:anywhere}
+@media(max-width:480px){
+  .hero-in{padding:38px 22px}
+  .legal{padding:20px 18px 26px}
+  .legal-head h1{font-size:28px;line-height:1.2}
+  .policy-links{flex-direction:column}
+  .band{padding:18px 14px;gap:10px}
+  .foot-links{gap:12px 18px}
+}
