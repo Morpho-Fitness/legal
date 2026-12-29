@@ -24,7 +24,7 @@
 <div class="wrap narrow">
   <div class="legal-head">
     <h1>Privacy Policy</h1>
-    <div class="meta">Updated 29 December 2026 &middot; Version 2026-12-29.1</div>
+    <div class="meta">Updated 29 December 2026 &middot; Version 2026-12-29.2</div>
   </div>
 
   <div class="legal">
@@ -103,14 +103,22 @@
     </ul>
 
     <h2>Optional diagnostics and analytics</h2>
-    <p>Manage <strong>Share diagnostics and analytics</strong> in <strong>Settings &rarr; Notifications &amp; privacy</strong>. When enabled, PostHog receives app openings, onboarding steps, subscription offer views and checkout actions with a random visit ID. The ID changes when you restart the app, switch accounts or turn off analytics. These events exclude your account ID, Apple Health data, Watch readings, nutrition and workout records. Earlier versions may have linked usage events to your account.</p>
+    <p>After signing in, you can manage <strong>Share diagnostics and analytics</strong> in <strong>Settings &rarr; Notifications &amp; privacy</strong>. When enabled, PostHog receives a random visit ID and usage events such as app openings, setup steps, feature tours, subscription offer views and checkout actions. These events exclude your account ID, Apple Health data, Watch readings, nutrition and workout records. Earlier versions may have linked usage events to your account.</p>
+    <p>In supported versions, if you explicitly enable this setting, we also use PostHog to measure when a visit starts, approximately how long Morpho is visible on screen, when you open Home and when you tap a Pro offer. This helps us understand how people find and use features. The visit ID changes when you restart the app, switch accounts or turn off analytics. With these additional measurements enabled, returning after at least 30 minutes in the background also starts a new visit. We do not connect this ID to your account ID or your guest visits.</p>
     <p>In versions with subscription analytics, if you enable this setting, we may also count future subscription events reported by RevenueCat, including trials, payments, renewals, cancellations, refunds and expirations. For these counts, we check your account preference and record the day, plan, event type, amount and currency when available, plus a hashed event ID to avoid duplicates. These counts contain no account ID or receipt. Turning the setting off stops new counts once your preference syncs. Past counts cannot be looked up by account ID.</p>
 
     <h2 id="guest">Optional guest analytics</h2>
-    <p>In versions that offer <strong>Share guest usage data</strong>, this setting is off by default. You can use Morpho as a guest without turning it on. If you opt in, we measure how many guests use Morpho and where people stop during setup so we can improve those steps.</p>
-    <p>We record when a visit starts, when we last receive an update and how long the app is in the foreground. We measure which setup steps you reach and complete and how long you spend on each one. We also record visits to the sign-up, email verification and subscription screens, whether you open the free version and whether you register or sign in. These records exclude your answers, health information, email address, verification code and account ID. We do not link them to your account or use them for advertising.</p>
+    <p>You can use Morpho as a guest without sharing usage data. <strong>Share guest usage data</strong> is off by default. You can decline or skip the question during setup. If you agree, we use Supabase to count guest visits and find steps where people have trouble. We start measuring only after you agree.</p>
+    <p>We record when a visit starts, when we last receive an update, how long Morpho is visible on screen and which setup steps you reach or complete. We measure time on each step, visits to the sign-up, email verification and subscription screens, use of Free and whether you register or sign in.</p>
+    <p>Versions with more detailed guest analytics ask for a new choice before collecting the additional details. If you agree, we also collect these details.</p>
+    <ul>
+      <li>Which steps you interact with, edit, skip or return to, whether you restart setup and whether a form rejects an entry.</li>
+      <li>Sign-up and sign-in attempts, requests for a new code, and results such as an incomplete or rejected code, a request limit or a technical error.</li>
+      <li>Returns to the app, approximate time on sign-up, verification, sign-in, Free and Pro offer screens, taps to open Free, and views, taps and dismissals of Pro offers.</li>
+    </ul>
+    <p>Guest analytics exclude your answers, health information, email address, password, codes and account ID. We do not link these visits to your account or use them for advertising.</p>
     <p>Morpho sends Supabase a random guest ID that lasts up to 30 days and a separate random ID for each visit. The analytics database stores these IDs in hashed form. Reports cover the last 30 days. Guest visit records are scheduled for deletion after 30 days.</p>
-    <p>To stop sharing, turn off <strong>Share guest usage data</strong> in <strong>Settings &rarr; Notifications &amp; privacy</strong>. Sharing also stops when you sign in or the guest ID expires. These changes stop future collection. Earlier visit records are removed on the schedule above.</p>
+    <p>To stop sharing, turn off <strong>Share guest usage data</strong> in <strong>Settings &rarr; Notifications &amp; privacy</strong>. Sharing also stops when you sign in or the guest ID expires. These changes stop future collection. Earlier visit records are removed on the schedule above. Your guest choice leaves your account analytics and advertising preferences unchanged.</p>
 
     <h2>Retention and deletion</h2>
     <p>Records saved to your account remain available for your history while you keep the account, even after a subscription ends. You can remove individual items where that option is provided. Backups can persist for a limited time until replaced. Accounting and dispute records may remain for a legally required period. See <a href="delete-account.html">what deletion covers</a>.</p>
