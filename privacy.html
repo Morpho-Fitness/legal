@@ -24,7 +24,7 @@
 <div class="wrap narrow">
   <div class="legal-head">
     <h1>Privacy Policy</h1>
-    <div class="meta">Updated 29 December 2026 &middot; Version 2026-12-29.2</div>
+    <div class="meta">Updated 30 December 2026 &middot; Version 2026-12-30.1</div>
   </div>
 
   <div class="legal">
@@ -41,6 +41,10 @@
       <li>With your permission, Morpho can read steps, active and total energy, heart rate, resting heart rate, heart rate variability, VO₂ max, blood oxygen, respiratory rate, body temperature, sleep stages and weight from <strong>Health Connect</strong> on Android.</li>
       <li>Optional <strong>diagnostics and analytics</strong> help us identify errors and understand how people use Morpho. The settings and providers are described below.</li>
     </ul>
+
+    <h2 id="sign-in">Signing in with Apple or Google</h2>
+    <p>Where offered, you can choose Apple or Google instead of using an email and password. Your provider authenticates you. Morpho sends a signed identity token to Supabase to verify the sign-in and open your existing account or create one if needed. The token can include your provider identifier, email address and basic profile details such as your name. Apple may supply a private relay address if you choose to hide your email. Morpho does not receive your Apple or Google password.</p>
+    <p>If you register after filling in the questionnaire and your profile still needs setting up, Morpho can reopen those answers on this device for review before you save them. Your answers are not shared with Apple or Google for sign-in. Signing in or accepting our terms does not enable optional analytics or advertising tracking.</p>
 
     <h2>Profile and diary choices</h2>
     <p>In versions with a separate profile sync switch, it starts off. Turning it on allows this device to save your profile details, including any injury or allergy notes, to your Supabase account. You can turn it off in <strong>Settings &rarr; Notifications &amp; privacy</strong>. This stops future profile uploads from this device. Existing account copies and other devices are separate. Signing out clears local profile changes that have not been uploaded. Older versions may automatically sync signed-in profiles.</p>
@@ -80,6 +84,7 @@
     <ul>
       <li><strong>Providing the service.</strong> We use the information needed to manage your account, deliver requested features and check paid access to perform our contract with you.</li>
       <li><strong>Optional features.</strong> We rely on consent for optional diagnostics and analytics. Where the separate controls described here are available, we ask for explicit consent to upload your health profile or include health details in an AI request. These choices do not cover every journal entry or device connection. You can decline optional sharing and withdraw consent for future processing. Some features depend on the information you choose to provide.</li>
+      <li><strong>Account reliability.</strong> We have a legitimate interest in checking that registration and profile setup work. We use counts from existing account records for this purpose, subject to your <a href="#rights">right to object</a>.</li>
       <li><strong>Security.</strong> Our legitimate interests in keeping accounts secure and preventing abuse are the basis for necessary access checks, error investigation and usage limits, subject to your rights.</li>
       <li><strong>Legal duties.</strong> We process records needed to comply with obligations such as responding to data rights requests or meeting accounting requirements.</li>
     </ul>
@@ -97,10 +102,15 @@
     <h2>Who processes your data</h2>
     <ul>
       <li><strong>Supabase</strong> — your account, synced records, photos and optional guest usage records.</li>
+      <li><strong>Apple or Google</strong> authenticates you if you choose its sign-in service.</li>
       <li><strong>Sentry</strong> receives error reports that may include your account ID. <strong>PostHog</strong> receives app usage events. You can turn off both in Settings.</li>
       <li><strong>RevenueCat</strong> and the <strong>Apple App Store</strong> — subscription state and billing.</li>
       <li><strong>OpenAI</strong> — AI analysis requests, as described above.</li>
     </ul>
+
+    <h2 id="counts">App openings and account totals</h2>
+    <p>Apple provides aggregate App Store reports for downloads and usage. Usage reports, such as sessions and retention, depend on the analytics sharing choice in your Apple device settings. They do not tell us which Morpho questionnaire steps you viewed. RevenueCat helps check subscriptions when the app starts. Its new customer totals can include people who have not registered and can differ from downloads and first openings.</p>
+    <p>To spot registration problems we count accounts created, confirmed, signed in and set up, grouped by date and sign-in method. The registration summary covers the last 30 calendar days and uses account records we already hold. It does not contain your questionnaire answers or a history of screen views. We keep it separate from guest visits. These counts do not require you to enable guest analytics.</p>
 
     <h2>Optional diagnostics and analytics</h2>
     <p>After signing in, you can manage <strong>Share diagnostics and analytics</strong> in <strong>Settings &rarr; Notifications &amp; privacy</strong>. When enabled, PostHog receives a random visit ID and usage events such as app openings, setup steps, feature tours, subscription offer views and checkout actions. These events exclude your account ID, Apple Health data, Watch readings, nutrition and workout records. Earlier versions may have linked usage events to your account.</p>
@@ -108,7 +118,8 @@
     <p>In versions with subscription analytics, if you enable this setting, we may also count future subscription events reported by RevenueCat, including trials, payments, renewals, cancellations, refunds and expirations. For these counts, we check your account preference and record the day, plan, event type, amount and currency when available, plus a hashed event ID to avoid duplicates. These counts contain no account ID or receipt. Turning the setting off stops new counts once your preference syncs. Past counts cannot be looked up by account ID.</p>
 
     <h2 id="guest">Optional guest analytics</h2>
-    <p>You can use Morpho as a guest without sharing usage data. <strong>Share guest usage data</strong> is off by default. You can decline or skip the question during setup. If you agree, we use Supabase to count guest visits and find steps where people have trouble. We start measuring only after you agree.</p>
+    <p>You can use Morpho as a guest without sharing usage data. <strong>Share guest usage data</strong> is off by default. On versions with <strong>How we use your data</strong>, you can open that link during setup and select <strong>Allow usage statistics</strong>. Earlier versions may offer a question you can decline or skip. Reading the notice or continuing setup does not turn on sharing.</p>
+    <p>If you agree, we use Supabase to count guest visits and find steps where people have trouble. We start measuring only after you agree. We do not reconstruct earlier steps. The first visit we can see in the last 30 days may be later than your first launch.</p>
     <p>We record when a visit starts, when we last receive an update, how long Morpho is visible on screen and which setup steps you reach or complete. We measure time on each step, visits to the sign-up, email verification and subscription screens, use of Free and whether you register or sign in.</p>
     <p>Versions with more detailed guest analytics ask for a new choice before collecting the additional details. If you agree, we also collect these details.</p>
     <ul>
@@ -135,7 +146,7 @@
     <p>Morpho uses HTTPS for connections to its servers and account access controls for online records. Some data, including medication and cycle entries, can also be stored in the app on your device. Protection of local records, backups and exported files depends on your device settings and where you keep the files. Use a device passcode and share exports only with people you trust.</p>
 
     <h2>International transfers</h2>
-    <p>Our providers (including Supabase, Sentry, PostHog, RevenueCat, and OpenAI) may process data in countries other than yours, including the United States. The applicable protection depends on the provider, destination and law. This can include an adequacy decision or contractual safeguards such as the UK International Data Transfer Agreement, EU Standard Contractual Clauses with the UK Addendum for UK transfers, or EU Standard Contractual Clauses for EU transfers. Email us to ask which safeguards apply to your data and how to obtain a copy.</p>
+    <p>Our providers (including Supabase, Apple, Google, Sentry, PostHog, RevenueCat, and OpenAI) may process data in countries other than yours, including the United States. The applicable protection depends on the provider, destination and law. This can include an adequacy decision or contractual safeguards such as the UK International Data Transfer Agreement, EU Standard Contractual Clauses with the UK Addendum for UK transfers, or EU Standard Contractual Clauses for EU transfers. Email us to ask which safeguards apply to your data and how to obtain a copy.</p>
 
     <h2>Legal disclosures</h2>
     <p>We may disclose information if required by law, court order, or a valid legal request, or to protect the rights, safety, and security of our users, the public, or Morpho.</p>
@@ -147,7 +158,7 @@
     <p>Morpho is a fitness, nutrition, habit, and education app. We do not diagnose, treat, prescribe medication, or provide medical advice. Speak with a licensed clinician before making health decisions.</p>
 
     <h2>Changes</h2>
-    <p>This edition clarifies how AI, profile uploads, permission records, food searches and deletion work across different app versions. We will update the date and version when the policy changes and give notice or ask for permission where required.</p>
+    <p>This edition explains Apple and Google sign-in, app opening and registration totals, and the separate choice to share guest usage data. Read the <a href="versions/2026-12-29.2/privacy.html">previous edition</a>. We will update the date and version when the policy changes and give notice or ask for permission where required.</p>
 
     <h2>Contact</h2>
     <p>For questions or requests, email <a href="mailto:morpho_app@outlook.com">morpho_app@outlook.com</a>.</p>
