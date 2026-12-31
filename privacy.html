@@ -24,7 +24,7 @@
 <div class="wrap narrow">
   <div class="legal-head">
     <h1>Privacy Policy</h1>
-    <div class="meta">Updated 30 December 2026 &middot; Version 2026-12-30.6</div>
+    <div class="meta">Updated 31 December 2026 &middot; Version 2026-12-31.1</div>
   </div>
 
   <div class="legal">
@@ -113,7 +113,7 @@
 
     <h2 id="counts">App openings and account totals</h2>
     <p>Apple provides aggregate App Store reports for downloads and usage. Usage reports, such as sessions and retention, depend on the analytics sharing choice in your Apple device settings. They do not tell us which Morpho questionnaire steps you viewed. RevenueCat helps check subscriptions when the app starts. Its new customer totals can include people who have not registered and can differ from downloads and first openings.</p>
-    <p>To spot registration problems we count accounts created, confirmed, signed in and set up, grouped by date and sign-in method. For email registration we also count accounts with a recorded confirmation email send and how many of those have confirmed. A send record does not establish delivery. The registration summary covers the last 30 calendar days and uses account records we already hold. It does not contain your questionnaire answers or a history of screen views. We keep it separate from guest visits. These counts do not require you to enable guest analytics.</p>
+    <p>To spot registration problems we count accounts created, confirmed, signed in and set up, grouped by date and sign-in method. For email registration we also count accounts with a recorded confirmation email send and how many of those have confirmed. We calculate the median time to confirmation. Once accounts are at least 24 hours old, we also count how many are waiting for confirmation, have confirmed without a recorded sign-in, have signed in without completing setup, or have completed setup. A send record does not establish delivery. The registration summary covers the last 30 calendar days and uses account records we already hold. It does not contain your questionnaire answers or a history of screen views. We keep it separate from guest visits. These counts do not require you to enable guest analytics.</p>
 
     <h2 id="setup">First setup statistics on iPhone</h2>
     <p><strong>Sharing is off by default.</strong> On versions with this feature, your iPhone checks the age you enter. In the first guest questionnaire, adults aged 18 to 99 can open <strong>How we use your data</strong> on step one and choose <strong>Share setup statistics</strong> to help us find confusing or slow steps. Reading the information, continuing or creating an account does not turn this on. There is no setup statistics request or measurement before you choose to share.</p>
@@ -126,7 +126,7 @@
     <p>We do not try to identify anyone from these totals or combine them with account data, guest visits, advertising or network records. We do not use them to measure ads, make decisions about you or create profiles. <a href="#guest">Sharing individual guest visits</a> is a separate choice and stays off unless you allow it. You can <a href="#rights">contact us about your rights</a>.</p>
 
     <h2>Optional diagnostics and analytics</h2>
-    <p>After signing in, you can manage <strong>Share diagnostics and analytics</strong> in <strong>Settings &rarr; Notifications &amp; privacy</strong>. When enabled, PostHog receives a random visit ID and usage events such as app openings, setup steps, feature tours, subscription offer views and checkout actions. These events exclude your account ID, Apple Health data, Watch readings, nutrition and workout records. Earlier versions may have linked usage events to your account.</p>
+    <p>After signing in, you can manage <strong>Share diagnostics and analytics</strong> in <strong>Settings &rarr; Notifications &amp; privacy</strong>. When enabled, PostHog receives a random visit ID and usage events such as app openings, feature tours, subscription offer views and checkout actions. Earlier builds may also send setup events to PostHog with this setting on. The next iOS update after build 134 will exclude questionnaire events and the opening and closing of the subscription offer shown directly after setup from PostHog. We use the guest reports and registration totals described here to improve setup. We do not send these reports to ad networks or combine them with advertising profiles. These events exclude your account ID, Apple Health data, Watch readings, nutrition and workout records. Earlier versions may have linked usage events to your account.</p>
     <p>In supported versions, if you explicitly enable this setting, we also use PostHog to measure when a visit starts, approximately how long Morpho is visible on screen, when you open Home and when you tap a Pro offer. This helps us understand how people find and use features. The visit ID changes when you restart the app, switch accounts or turn off analytics. With these additional measurements enabled, returning after at least 30 minutes in the background also starts a new visit. We do not connect this ID to your account ID or your guest visits.</p>
     <p>In versions with subscription analytics, if you enable this setting, we may also count future subscription events reported by RevenueCat, including trials, payments, renewals, cancellations, refunds and expirations. For these counts, we check your account preference and record the day, plan, event type, amount and currency when available, plus a hashed event ID to avoid duplicates. These counts contain no account ID or receipt. Turning the setting off stops new counts once your preference syncs. Past counts cannot be looked up by account ID.</p>
 
@@ -171,7 +171,7 @@
     <p>Morpho is a fitness, nutrition, habit, and education app. We do not diagnose, treat, prescribe medication, or provide medical advice. Speak with a licensed clinician before making health decisions.</p>
 
     <h2>Changes</h2>
-    <p>This edition clarifies where you can choose to share setup statistics and how we count email confirmations using existing account records. Read the <a href="versions/2026-12-30.5/privacy.html">previous edition</a>. We will update the date and version when the policy changes and give notice or ask for permission where required.</p>
+    <p>This edition explains the registration summaries and which setup events the updated iOS app excludes from PostHog. Read the <a href="versions/2026-12-30.6/privacy.html">previous edition</a>. We will update the date and version when the policy changes and give notice or ask for permission where required.</p>
 
     <h2>Contact</h2>
     <p>For questions or requests, email <a href="mailto:morpho_app@outlook.com">morpho_app@outlook.com</a>.</p>
